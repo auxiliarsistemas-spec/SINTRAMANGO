@@ -1,0 +1,8 @@
+{
+  "name": "SINTRAMANGO",
+  "description": "Sistema de Inocuidad y Trazabilidad del Mango. Aplicación institucional para el registro, auditoría y trazabilidad bajo regulaciones FDA FSMA y PSR.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
